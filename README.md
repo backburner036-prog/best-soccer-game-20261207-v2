@@ -1,8 +1,8 @@
 # Liga Nusantara — 8 Tim, 3 Mode, Tendangan Garuda
 
 ![Liga Nusantara](https://make.fun/badge/best-soccer-game-20261207-1600.svg)
-![Rank](https://make.fun/badge/best-soccer-game-20261207-1600/rank.svg)
-![Reward](https://make.fun/badge/best-soccer-game-20261207-1600/reward.svg)
+![Rank](https://make.fun/badge/best-soccer-game-20261207-1600/backburner036-prog/best-soccer-game-20261207-v2/rank.svg)
+![Reward](https://make.fun/badge/best-soccer-game-20261207-1600/backburner036-prog/best-soccer-game-20261207-v2/reward.svg)
 
 Game sepak bola 2D orisinal untuk bounty [best-soccer-game-20261207-1600](https://make.fun/bounty/best-soccer-game-20261207-1600) di make.fun. Berjalan offline di desktop Chrome dari file statis, tanpa network request.
 
