@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Liga Nusantara — 8 Tim, 3 Mode, Tendangan Garuda</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html,body{margin:0;padding:0;background:#06281a;height:100%;overflow:hidden}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 30%,#0d5c33,#06281a 75%)}
+  canvas{display:block;width:min(1280px,100vw);height:min(720px,100vh);background:#0a7a3d;box-shadow:0 0 60px rgba(0,0,0,.6)}
+  #help{position:fixed;left:10px;bottom:8px;color:#cfe8d8;font:12px system-ui,sans-serif;opacity:.75}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
